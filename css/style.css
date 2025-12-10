@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: brown;
+    background: cornsilk;
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.navbar{
+    background: linear-gradient(135deg,#69422f 0%, #764ba2);
+    padding: 1rem 0;
+    box-shadow: 0 4px 20px rgba(102, 126, 23, 0.3);
+    position: sticky;
+    z-index: 1000;
+}
+.navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container h1{
+    color:white;
+    font-size:  2.5rem;
+    font-weight: 900;
+    text-align: left;
+}
+
+
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    flex-direction: column;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    ,url("https://media.gq.com.mx/photos/61e70ca25def32c5619cef06/16:9/w_1280,c_limit/Lenovo%20Yoga%20Slim%207%20Pro.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.hero-content{
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+.hero-content h2{
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+button {
+    background-color: rgb(168, 235, 215);
+    padding: 16px 32px;
+    font-size: 20px;
+    border-radius: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 10px 10px 40px rgb(3, 3, 3);
+}
+.promotions-section {
+    background-color: #ffffff;
+    padding: 12px 5%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 48px;
+    font-size: 40px;
+    color: #902c08;
+}
+
+.promo-card {
+    background-color: #000000;
+    padding: 64px 5%;
+}
+
+.promotion-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.promo-card {
+    transition: background-color 0.3s ease;
+    color: rgb(0, 0, 0);
+    background-color: rgb(207, 142, 142);
+    padding: 32px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+.promo-card:hover{
+    background-color: #d860aa;
+}
+
+.promo-card h3 {
+    margin-bottom: 16px;
+    color:#0a0502;
+    font-size: 28px;
+}
+
+.promo-price {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+    color:#ebebeb;
+    margin-top: 16px;
+}
+
+.promo-card p {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    
+   
+}
+.hero-content p{
+    font-size: 30 px;
+    margin-bottom: 50px;
+    
+}
+.hero-content h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+    
+}
+.cta-button{
+    background-color: #e9835e;
+    padding: 2px 32px;
+    font-size: 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color: rgb(0, 0, 0);
+}
+.cta-button:hover{
+    background-color: #e74e1a;
+}
+footer{
+    
+background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 48px 5%;
+}
+.footer-content {
+     max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-bottom: 32px;
+}
+
+.footer-section h3 {
+    margin-bottom: 16px;
+    font-size: 24px;
+    color: #902c08;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footer-section p {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 32px;
+    border-top: 1px solid #902c08;
+}
